@@ -1,0 +1,1200 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D09597E92E6EB3B900960902 /* IbanGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09597E82E6EB3B900960902 /* IbanGenerator.swift */; };
+		D09B77EF2E71661A001C4B98 /* DepositMoneyViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09B77EE2E71661A001C4B98 /* DepositMoneyViewController.swift */; };
+		D09B77F12E71662A001C4B98 /* DepositMoneyPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09B77F02E71662A001C4B98 /* DepositMoneyPresenter.swift */; };
+		D09B77F32E716637001C4B98 /* DepositMoneyInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09B77F22E716637001C4B98 /* DepositMoneyInteractor.swift */; };
+		D09B77F52E71664B001C4B98 /* DepositMoneyRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09B77F42E71664B001C4B98 /* DepositMoneyRouter.swift */; };
+		D09B77F72E716658001C4B98 /* DepositMoneyProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09B77F62E716658001C4B98 /* DepositMoneyProtocol.swift */; };
+		D09B78012E71AABA001C4B98 /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09B78002E71AABA001C4B98 /* ProfileViewController.swift */; };
+		D09B78032E71AACB001C4B98 /* ProfileProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09B78022E71AACB001C4B98 /* ProfileProtocol.swift */; };
+		D09B78052E71AADD001C4B98 /* ProfilePresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09B78042E71AADD001C4B98 /* ProfilePresenter.swift */; };
+		D09B78072E71AAF1001C4B98 /* ProfileInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09B78062E71AAF1001C4B98 /* ProfileInteractor.swift */; };
+		D09B78092E71AAFC001C4B98 /* ProfileRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09B78082E71AAFC001C4B98 /* ProfileRouter.swift */; };
+		D0D93B852E6AAC1100E6AFEC /* BillEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D93B842E6AAC1100E6AFEC /* BillEntity.swift */; };
+		D0D93B9A2E6AC24C00E6AFEC /* BillListProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D93B992E6AC24C00E6AFEC /* BillListProtocol.swift */; };
+		D0D93B9D2E6AC4BF00E6AFEC /* AddBillProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D93B9C2E6AC4BF00E6AFEC /* AddBillProtocol.swift */; };
+		D0D93B9F2E6AC55600E6AFEC /* BillPayProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D93B9E2E6AC55600E6AFEC /* BillPayProtocol.swift */; };
+		D0D93BA12E6ACA9500E6AFEC /* BillListInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D93BA02E6ACA9500E6AFEC /* BillListInteractor.swift */; };
+		D0D93BA32E6ACBDC00E6AFEC /* AddBillInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D93BA22E6ACBDC00E6AFEC /* AddBillInteractor.swift */; };
+		D0D93BA52E6ACCCC00E6AFEC /* BillPayInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D93BA42E6ACCCC00E6AFEC /* BillPayInteractor.swift */; };
+		D0D93BA72E6ACE0600E6AFEC /* BillListPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D93BA62E6ACE0600E6AFEC /* BillListPresenter.swift */; };
+		D0D93BA92E6AD1E700E6AFEC /* AddBillPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D93BA82E6AD1E700E6AFEC /* AddBillPresenter.swift */; };
+		D0D93BAB2E6AD37800E6AFEC /* BillPayPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D93BAA2E6AD37800E6AFEC /* BillPayPresenter.swift */; };
+		D0D93BAD2E6AD54700E6AFEC /* BilllistRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D93BAC2E6AD54700E6AFEC /* BilllistRouter.swift */; };
+		D0D93BAF2E6AD61200E6AFEC /* AddBillRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D93BAE2E6AD61200E6AFEC /* AddBillRouter.swift */; };
+		D0D93BB12E6AD66600E6AFEC /* BillPayRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D93BB02E6AD66600E6AFEC /* BillPayRouter.swift */; };
+		D0D93BB32E6AD6C800E6AFEC /* BillsListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D93BB22E6AD6C800E6AFEC /* BillsListViewController.swift */; };
+		D0D93BB52E6AD6F500E6AFEC /* AddBillViewController..swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D93BB42E6AD6F500E6AFEC /* AddBillViewController..swift */; };
+		D0D93BB72E6AD72800E6AFEC /* BillPayViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D93BB62E6AD72800E6AFEC /* BillPayViewController.swift */; };
+		D0E6826A2E72E7A4006866D7 /* TableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E682692E72E7A4006866D7 /* TableViewCell.swift */; };
+		D0F40F1C2E6966FF00643303 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F1B2E6966FF00643303 /* AppDelegate.swift */; };
+		D0F40F1E2E6966FF00643303 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F1D2E6966FF00643303 /* SceneDelegate.swift */; };
+		D0F40F202E6966FF00643303 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F1F2E6966FF00643303 /* ViewController.swift */; };
+		D0F40F252E69670300643303 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D0F40F242E69670300643303 /* Assets.xcassets */; };
+		D0F40F282E69670300643303 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D0F40F262E69670300643303 /* LaunchScreen.storyboard */; };
+		D0F40F302E69690400643303 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = D0F40F2F2E69690400643303 /* GoogleService-Info.plist */; };
+		D0F40F332E69698400643303 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = D0F40F322E69698400643303 /* FirebaseAnalytics */; };
+		D0F40F352E69698400643303 /* FirebaseAnalyticsOnDeviceConversion in Frameworks */ = {isa = PBXBuildFile; productRef = D0F40F342E69698400643303 /* FirebaseAnalyticsOnDeviceConversion */; };
+		D0F40F372E69698400643303 /* FirebaseAnalyticsSwift in Frameworks */ = {isa = PBXBuildFile; productRef = D0F40F362E69698400643303 /* FirebaseAnalyticsSwift */; };
+		D0F40F392E69698400643303 /* FirebaseAnalyticsWithoutAdIdSupport in Frameworks */ = {isa = PBXBuildFile; productRef = D0F40F382E69698400643303 /* FirebaseAnalyticsWithoutAdIdSupport */; };
+		D0F40F3B2E69698400643303 /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = D0F40F3A2E69698400643303 /* FirebaseAppCheck */; };
+		D0F40F3E2E6969AD00643303 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = D0F40F3D2E6969AD00643303 /* FirebaseAuth */; };
+		D0F40F412E6969CB00643303 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = D0F40F402E6969CB00643303 /* Alamofire */; };
+		D0F40F432E6969CB00643303 /* AlamofireDynamic in Frameworks */ = {isa = PBXBuildFile; productRef = D0F40F422E6969CB00643303 /* AlamofireDynamic */; };
+		D0F40F5E2E696B4C00643303 /* AppContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F5D2E696B4C00643303 /* AppContainer.swift */; };
+		D0F40F602E696B9B00643303 /* ApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F5F2E696B9B00643303 /* ApiClient.swift */; };
+		D0F40F622E696BF200643303 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F612E696BF200643303 /* AuthService.swift */; };
+		D0F40F642E696C1C00643303 /* FirestoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F632E696C1C00643303 /* FirestoreService.swift */; };
+		D0F40F662E696CC200643303 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = D0F40F652E696CC200643303 /* FirebaseFirestore */; };
+		D0F40F682E696D1D00643303 /* LoginProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F672E696D1D00643303 /* LoginProtocol.swift */; };
+		D0F40F6A2E696D2A00643303 /* LoginPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F692E696D2A00643303 /* LoginPresenter.swift */; };
+		D0F40F6C2E696D3500643303 /* LoginInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F6B2E696D3500643303 /* LoginInteractor.swift */; };
+		D0F40F6E2E696D3E00643303 /* LoginRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F6D2E696D3E00643303 /* LoginRouter.swift */; };
+		D0F40F702E696D4B00643303 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F6F2E696D4B00643303 /* LoginViewController.swift */; };
+		D0F40F722E696D5D00643303 /* RegisterProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F712E696D5D00643303 /* RegisterProtocol.swift */; };
+		D0F40F742E696D6900643303 /* RegisterPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F732E696D6900643303 /* RegisterPresenter.swift */; };
+		D0F40F762E696D7400643303 /* RegisterInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F752E696D7400643303 /* RegisterInteractor.swift */; };
+		D0F40F782E696D8000643303 /* RegisterRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F772E696D8000643303 /* RegisterRouter.swift */; };
+		D0F40F7A2E696D8F00643303 /* RegisterViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F792E696D8F00643303 /* RegisterViewController.swift */; };
+		D0F40F7C2E696DA100643303 /* HomeProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F7B2E696DA100643303 /* HomeProtocol.swift */; };
+		D0F40F7E2E696DB000643303 /* HomePresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F7D2E696DB000643303 /* HomePresenter.swift */; };
+		D0F40F802E696DBC00643303 /* HomeInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F7F2E696DBC00643303 /* HomeInteractor.swift */; };
+		D0F40F822E696DC500643303 /* HomeRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F812E696DC500643303 /* HomeRouter.swift */; };
+		D0F40F842E696DD200643303 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F832E696DD200643303 /* HomeViewController.swift */; };
+		D0F40F8C2E698B0300643303 /* TransferProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F8B2E698B0300643303 /* TransferProtocol.swift */; };
+		D0F40F8E2E698B1300643303 /* TransferViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F8D2E698B1300643303 /* TransferViewController.swift */; };
+		D0F40F902E698B2100643303 /* TransferPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F8F2E698B2100643303 /* TransferPresenter.swift */; };
+		D0F40F922E698B2E00643303 /* TransferInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F912E698B2E00643303 /* TransferInteractor.swift */; };
+		D0F40F942E698B3B00643303 /* TransferRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F932E698B3B00643303 /* TransferRouter.swift */; };
+		D0F40F962E69A86900643303 /* NetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F952E69A86900643303 /* NetworkClient.swift */; };
+		D0F40F982E69AAC700643303 /* RatesService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F40F972E69AAC700643303 /* RatesService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		D09597E82E6EB3B900960902 /* IbanGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IbanGenerator.swift; sourceTree = "<group>"; };
+		D09B77EE2E71661A001C4B98 /* DepositMoneyViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DepositMoneyViewController.swift; sourceTree = "<group>"; };
+		D09B77F02E71662A001C4B98 /* DepositMoneyPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DepositMoneyPresenter.swift; sourceTree = "<group>"; };
+		D09B77F22E716637001C4B98 /* DepositMoneyInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DepositMoneyInteractor.swift; sourceTree = "<group>"; };
+		D09B77F42E71664B001C4B98 /* DepositMoneyRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DepositMoneyRouter.swift; sourceTree = "<group>"; };
+		D09B77F62E716658001C4B98 /* DepositMoneyProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DepositMoneyProtocol.swift; sourceTree = "<group>"; };
+		D09B78002E71AABA001C4B98 /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
+		D09B78022E71AACB001C4B98 /* ProfileProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileProtocol.swift; sourceTree = "<group>"; };
+		D09B78042E71AADD001C4B98 /* ProfilePresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfilePresenter.swift; sourceTree = "<group>"; };
+		D09B78062E71AAF1001C4B98 /* ProfileInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileInteractor.swift; sourceTree = "<group>"; };
+		D09B78082E71AAFC001C4B98 /* ProfileRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileRouter.swift; sourceTree = "<group>"; };
+		D0D93B842E6AAC1100E6AFEC /* BillEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillEntity.swift; sourceTree = "<group>"; };
+		D0D93B992E6AC24C00E6AFEC /* BillListProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillListProtocol.swift; sourceTree = "<group>"; };
+		D0D93B9C2E6AC4BF00E6AFEC /* AddBillProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddBillProtocol.swift; sourceTree = "<group>"; };
+		D0D93B9E2E6AC55600E6AFEC /* BillPayProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillPayProtocol.swift; sourceTree = "<group>"; };
+		D0D93BA02E6ACA9500E6AFEC /* BillListInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillListInteractor.swift; sourceTree = "<group>"; };
+		D0D93BA22E6ACBDC00E6AFEC /* AddBillInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddBillInteractor.swift; sourceTree = "<group>"; };
+		D0D93BA42E6ACCCC00E6AFEC /* BillPayInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillPayInteractor.swift; sourceTree = "<group>"; };
+		D0D93BA62E6ACE0600E6AFEC /* BillListPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillListPresenter.swift; sourceTree = "<group>"; };
+		D0D93BA82E6AD1E700E6AFEC /* AddBillPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddBillPresenter.swift; sourceTree = "<group>"; };
+		D0D93BAA2E6AD37800E6AFEC /* BillPayPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillPayPresenter.swift; sourceTree = "<group>"; };
+		D0D93BAC2E6AD54700E6AFEC /* BilllistRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BilllistRouter.swift; sourceTree = "<group>"; };
+		D0D93BAE2E6AD61200E6AFEC /* AddBillRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddBillRouter.swift; sourceTree = "<group>"; };
+		D0D93BB02E6AD66600E6AFEC /* BillPayRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillPayRouter.swift; sourceTree = "<group>"; };
+		D0D93BB22E6AD6C800E6AFEC /* BillsListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillsListViewController.swift; sourceTree = "<group>"; };
+		D0D93BB42E6AD6F500E6AFEC /* AddBillViewController..swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddBillViewController..swift; sourceTree = "<group>"; };
+		D0D93BB62E6AD72800E6AFEC /* BillPayViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillPayViewController.swift; sourceTree = "<group>"; };
+		D0E682692E72E7A4006866D7 /* TableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableViewCell.swift; sourceTree = "<group>"; };
+		D0F40F182E6966FF00643303 /* bankaViperClean.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = bankaViperClean.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D0F40F1B2E6966FF00643303 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		D0F40F1D2E6966FF00643303 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		D0F40F1F2E6966FF00643303 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		D0F40F242E69670300643303 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D0F40F272E69670300643303 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		D0F40F292E69670300643303 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D0F40F2F2E69690400643303 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		D0F40F5D2E696B4C00643303 /* AppContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppContainer.swift; sourceTree = "<group>"; };
+		D0F40F5F2E696B9B00643303 /* ApiClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApiClient.swift; sourceTree = "<group>"; };
+		D0F40F612E696BF200643303 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		D0F40F632E696C1C00643303 /* FirestoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirestoreService.swift; sourceTree = "<group>"; };
+		D0F40F672E696D1D00643303 /* LoginProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginProtocol.swift; sourceTree = "<group>"; };
+		D0F40F692E696D2A00643303 /* LoginPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginPresenter.swift; sourceTree = "<group>"; };
+		D0F40F6B2E696D3500643303 /* LoginInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginInteractor.swift; sourceTree = "<group>"; };
+		D0F40F6D2E696D3E00643303 /* LoginRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginRouter.swift; sourceTree = "<group>"; };
+		D0F40F6F2E696D4B00643303 /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		D0F40F712E696D5D00643303 /* RegisterProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterProtocol.swift; sourceTree = "<group>"; };
+		D0F40F732E696D6900643303 /* RegisterPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterPresenter.swift; sourceTree = "<group>"; };
+		D0F40F752E696D7400643303 /* RegisterInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterInteractor.swift; sourceTree = "<group>"; };
+		D0F40F772E696D8000643303 /* RegisterRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterRouter.swift; sourceTree = "<group>"; };
+		D0F40F792E696D8F00643303 /* RegisterViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterViewController.swift; sourceTree = "<group>"; };
+		D0F40F7B2E696DA100643303 /* HomeProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeProtocol.swift; sourceTree = "<group>"; };
+		D0F40F7D2E696DB000643303 /* HomePresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePresenter.swift; sourceTree = "<group>"; };
+		D0F40F7F2E696DBC00643303 /* HomeInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeInteractor.swift; sourceTree = "<group>"; };
+		D0F40F812E696DC500643303 /* HomeRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeRouter.swift; sourceTree = "<group>"; };
+		D0F40F832E696DD200643303 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		D0F40F8B2E698B0300643303 /* TransferProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransferProtocol.swift; sourceTree = "<group>"; };
+		D0F40F8D2E698B1300643303 /* TransferViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransferViewController.swift; sourceTree = "<group>"; };
+		D0F40F8F2E698B2100643303 /* TransferPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransferPresenter.swift; sourceTree = "<group>"; };
+		D0F40F912E698B2E00643303 /* TransferInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransferInteractor.swift; sourceTree = "<group>"; };
+		D0F40F932E698B3B00643303 /* TransferRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransferRouter.swift; sourceTree = "<group>"; };
+		D0F40F952E69A86900643303 /* NetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkClient.swift; sourceTree = "<group>"; };
+		D0F40F972E69AAC700643303 /* RatesService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatesService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D0F40F152E6966FF00643303 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D0F40F372E69698400643303 /* FirebaseAnalyticsSwift in Frameworks */,
+				D0F40F412E6969CB00643303 /* Alamofire in Frameworks */,
+				D0F40F3E2E6969AD00643303 /* FirebaseAuth in Frameworks */,
+				D0F40F332E69698400643303 /* FirebaseAnalytics in Frameworks */,
+				D0F40F352E69698400643303 /* FirebaseAnalyticsOnDeviceConversion in Frameworks */,
+				D0F40F662E696CC200643303 /* FirebaseFirestore in Frameworks */,
+				D0F40F432E6969CB00643303 /* AlamofireDynamic in Frameworks */,
+				D0F40F3B2E69698400643303 /* FirebaseAppCheck in Frameworks */,
+				D0F40F392E69698400643303 /* FirebaseAnalyticsWithoutAdIdSupport in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D09597E72E6EB39D00960902 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				D09597E82E6EB3B900960902 /* IbanGenerator.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		D09B77E72E7165AC001C4B98 /* Account */ = {
+			isa = PBXGroup;
+			children = (
+				D09B77E82E7165CF001C4B98 /* DepozitMoney */,
+			);
+			path = Account;
+			sourceTree = "<group>";
+		};
+		D09B77E82E7165CF001C4B98 /* DepozitMoney */ = {
+			isa = PBXGroup;
+			children = (
+				D09B77ED2E716607001C4B98 /* View */,
+				D09B77EC2E7165FE001C4B98 /* Presenter */,
+				D09B77EB2E7165F6001C4B98 /* Interactor */,
+				D09B77EA2E7165EC001C4B98 /* Router */,
+				D09B77E92E7165E5001C4B98 /* Protocol */,
+			);
+			path = DepozitMoney;
+			sourceTree = "<group>";
+		};
+		D09B77E92E7165E5001C4B98 /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				D09B77F62E716658001C4B98 /* DepositMoneyProtocol.swift */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+		D09B77EA2E7165EC001C4B98 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				D09B77F42E71664B001C4B98 /* DepositMoneyRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		D09B77EB2E7165F6001C4B98 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				D09B77F22E716637001C4B98 /* DepositMoneyInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		D09B77EC2E7165FE001C4B98 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				D09B77F02E71662A001C4B98 /* DepositMoneyPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		D09B77ED2E716607001C4B98 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				D09B77EE2E71661A001C4B98 /* DepositMoneyViewController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		D09B77FA2E71AA6A001C4B98 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				D09B77FF2E71AAA7001C4B98 /* Protocol */,
+				D09B77FE2E71AAA2001C4B98 /* View */,
+				D09B77FD2E71AA96001C4B98 /* Presenter */,
+				D09B77FC2E71AA8D001C4B98 /* Interactor */,
+				D09B77FB2E71AA71001C4B98 /* Router */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		D09B77FB2E71AA71001C4B98 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				D09B78082E71AAFC001C4B98 /* ProfileRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		D09B77FC2E71AA8D001C4B98 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				D09B78062E71AAF1001C4B98 /* ProfileInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		D09B77FD2E71AA96001C4B98 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				D09B78042E71AADD001C4B98 /* ProfilePresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		D09B77FE2E71AAA2001C4B98 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				D09B78002E71AABA001C4B98 /* ProfileViewController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		D09B77FF2E71AAA7001C4B98 /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				D09B78022E71AACB001C4B98 /* ProfileProtocol.swift */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+		D0D93B832E6AABF700E6AFEC /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93B842E6AAC1100E6AFEC /* BillEntity.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D0D93B862E6AC15A00E6AFEC /* Bill */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93B892E6AC1C800E6AFEC /* BillPay */,
+				D0D93B882E6AC1B200E6AFEC /* AddBill */,
+				D0D93B872E6AC16900E6AFEC /* BillList */,
+			);
+			path = Bill;
+			sourceTree = "<group>";
+		};
+		D0D93B872E6AC16900E6AFEC /* BillList */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93B982E6AC23B00E6AFEC /* Router */,
+				D0D93B8D2E6AC1EE00E6AFEC /* View */,
+				D0D93B8C2E6AC1E800E6AFEC /* Presenter */,
+				D0D93B8B2E6AC1E000E6AFEC /* Interactor */,
+				D0D93B8A2E6AC1D900E6AFEC /* Protocol */,
+			);
+			path = BillList;
+			sourceTree = "<group>";
+		};
+		D0D93B882E6AC1B200E6AFEC /* AddBill */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93B922E6AC21200E6AFEC /* Router */,
+				D0D93B912E6AC20C00E6AFEC /* View */,
+				D0D93B902E6AC20200E6AFEC /* Presenter */,
+				D0D93B8F2E6AC1FB00E6AFEC /* Interactor */,
+				D0D93B8E2E6AC1F400E6AFEC /* Protocol */,
+			);
+			path = AddBill;
+			sourceTree = "<group>";
+		};
+		D0D93B892E6AC1C800E6AFEC /* BillPay */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93B972E6AC23100E6AFEC /* Protocol */,
+				D0D93B962E6AC22D00E6AFEC /* View */,
+				D0D93B952E6AC22700E6AFEC /* Presenter */,
+				D0D93B942E6AC21E00E6AFEC /* Interactor */,
+				D0D93B932E6AC21900E6AFEC /* Router */,
+			);
+			path = BillPay;
+			sourceTree = "<group>";
+		};
+		D0D93B8A2E6AC1D900E6AFEC /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93B992E6AC24C00E6AFEC /* BillListProtocol.swift */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+		D0D93B8B2E6AC1E000E6AFEC /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93BA02E6ACA9500E6AFEC /* BillListInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		D0D93B8C2E6AC1E800E6AFEC /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93BA62E6ACE0600E6AFEC /* BillListPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		D0D93B8D2E6AC1EE00E6AFEC /* View */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93BB22E6AD6C800E6AFEC /* BillsListViewController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		D0D93B8E2E6AC1F400E6AFEC /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93B9C2E6AC4BF00E6AFEC /* AddBillProtocol.swift */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+		D0D93B8F2E6AC1FB00E6AFEC /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93BA22E6ACBDC00E6AFEC /* AddBillInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		D0D93B902E6AC20200E6AFEC /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93BA82E6AD1E700E6AFEC /* AddBillPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		D0D93B912E6AC20C00E6AFEC /* View */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93BB42E6AD6F500E6AFEC /* AddBillViewController..swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		D0D93B922E6AC21200E6AFEC /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93BAE2E6AD61200E6AFEC /* AddBillRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		D0D93B932E6AC21900E6AFEC /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93BB02E6AD66600E6AFEC /* BillPayRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		D0D93B942E6AC21E00E6AFEC /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93BA42E6ACCCC00E6AFEC /* BillPayInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		D0D93B952E6AC22700E6AFEC /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93BAA2E6AD37800E6AFEC /* BillPayPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		D0D93B962E6AC22D00E6AFEC /* View */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93BB62E6AD72800E6AFEC /* BillPayViewController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		D0D93B972E6AC23100E6AFEC /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93B9E2E6AC55600E6AFEC /* BillPayProtocol.swift */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+		D0D93B982E6AC23B00E6AFEC /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				D0D93BAC2E6AD54700E6AFEC /* BilllistRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		D0F40F0F2E6966FF00643303 = {
+			isa = PBXGroup;
+			children = (
+				D0F40F1A2E6966FF00643303 /* bankaViperClean */,
+				D0F40F192E6966FF00643303 /* Products */,
+				D0F40F3C2E6969AD00643303 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		D0F40F192E6966FF00643303 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F182E6966FF00643303 /* bankaViperClean.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D0F40F1A2E6966FF00643303 /* bankaViperClean */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F452E696A4000643303 /* Core */,
+				D0F40F442E696A3700643303 /* Modules */,
+				D0F40F1B2E6966FF00643303 /* AppDelegate.swift */,
+				D0F40F1D2E6966FF00643303 /* SceneDelegate.swift */,
+				D0F40F1F2E6966FF00643303 /* ViewController.swift */,
+				D0F40F242E69670300643303 /* Assets.xcassets */,
+				D0F40F262E69670300643303 /* LaunchScreen.storyboard */,
+				D0F40F292E69670300643303 /* Info.plist */,
+				D0F40F2F2E69690400643303 /* GoogleService-Info.plist */,
+				D0E682692E72E7A4006866D7 /* TableViewCell.swift */,
+			);
+			path = bankaViperClean;
+			sourceTree = "<group>";
+		};
+		D0F40F3C2E6969AD00643303 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D0F40F442E696A3700643303 /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				D09B77FA2E71AA6A001C4B98 /* Profile */,
+				D09B77E72E7165AC001C4B98 /* Account */,
+				D0D93B862E6AC15A00E6AFEC /* Bill */,
+				D0F40F852E698ABE00643303 /* Transfer */,
+				D0F40F4A2E696A8300643303 /* Auth */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		D0F40F452E696A4000643303 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				D09597E72E6EB39D00960902 /* Utils */,
+				D0D93B832E6AABF700E6AFEC /* Models */,
+				D0F40F492E696A7800643303 /* DI */,
+				D0F40F482E696A6F00643303 /* Networking */,
+				D0F40F472E696A6700643303 /* Services */,
+				D0F40F462E696A5F00643303 /* Cammon */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		D0F40F462E696A5F00643303 /* Cammon */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Cammon;
+			sourceTree = "<group>";
+		};
+		D0F40F472E696A6700643303 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F612E696BF200643303 /* AuthService.swift */,
+				D0F40F632E696C1C00643303 /* FirestoreService.swift */,
+				D0F40F972E69AAC700643303 /* RatesService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D0F40F482E696A6F00643303 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F5F2E696B9B00643303 /* ApiClient.swift */,
+				D0F40F952E69A86900643303 /* NetworkClient.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		D0F40F492E696A7800643303 /* DI */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F5D2E696B4C00643303 /* AppContainer.swift */,
+			);
+			path = DI;
+			sourceTree = "<group>";
+		};
+		D0F40F4A2E696A8300643303 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F4D2E696A9C00643303 /* Login */,
+				D0F40F4C2E696A9400643303 /* Register */,
+				D0F40F4B2E696A8E00643303 /* Home */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		D0F40F4B2E696A8E00643303 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F5B2E696B1500643303 /* View */,
+				D0F40F5C2E696B1A00643303 /* Protocol */,
+				D0F40F5A2E696B0900643303 /* Presenter */,
+				D0F40F592E696B0100643303 /* Interactor */,
+				D0F40F582E696AF400643303 /* Router */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		D0F40F4C2E696A9400643303 /* Register */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F572E696AE900643303 /* Protocol */,
+				D0F40F562E696AE500643303 /* View */,
+				D0F40F552E696ADD00643303 /* Presenter */,
+				D0F40F542E696AD700643303 /* Interactor */,
+				D0F40F532E696ACC00643303 /* Router */,
+			);
+			path = Register;
+			sourceTree = "<group>";
+		};
+		D0F40F4D2E696A9C00643303 /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F522E696AC100643303 /* Protocol */,
+				D0F40F512E696ABB00643303 /* View */,
+				D0F40F502E696AB500643303 /* Presenter */,
+				D0F40F4F2E696AAD00643303 /* Interactor */,
+				D0F40F4E2E696AA700643303 /* Router */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
+		D0F40F4E2E696AA700643303 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F6D2E696D3E00643303 /* LoginRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		D0F40F4F2E696AAD00643303 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F6B2E696D3500643303 /* LoginInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		D0F40F502E696AB500643303 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F692E696D2A00643303 /* LoginPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		D0F40F512E696ABB00643303 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F6F2E696D4B00643303 /* LoginViewController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		D0F40F522E696AC100643303 /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F672E696D1D00643303 /* LoginProtocol.swift */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+		D0F40F532E696ACC00643303 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F772E696D8000643303 /* RegisterRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		D0F40F542E696AD700643303 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F752E696D7400643303 /* RegisterInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		D0F40F552E696ADD00643303 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F732E696D6900643303 /* RegisterPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		D0F40F562E696AE500643303 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F792E696D8F00643303 /* RegisterViewController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		D0F40F572E696AE900643303 /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F712E696D5D00643303 /* RegisterProtocol.swift */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+		D0F40F582E696AF400643303 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F812E696DC500643303 /* HomeRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		D0F40F592E696B0100643303 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F7F2E696DBC00643303 /* HomeInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		D0F40F5A2E696B0900643303 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F7D2E696DB000643303 /* HomePresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		D0F40F5B2E696B1500643303 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F832E696DD200643303 /* HomeViewController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		D0F40F5C2E696B1A00643303 /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F7B2E696DA100643303 /* HomeProtocol.swift */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+		D0F40F852E698ABE00643303 /* Transfer */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F8A2E698AEE00643303 /* Protocol */,
+				D0F40F892E698AE900643303 /* View */,
+				D0F40F882E698AE000643303 /* Presenter */,
+				D0F40F872E698AD100643303 /* Interactor */,
+				D0F40F862E698AC600643303 /* Router */,
+			);
+			path = Transfer;
+			sourceTree = "<group>";
+		};
+		D0F40F862E698AC600643303 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F932E698B3B00643303 /* TransferRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		D0F40F872E698AD100643303 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F912E698B2E00643303 /* TransferInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		D0F40F882E698AE000643303 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F8F2E698B2100643303 /* TransferPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		D0F40F892E698AE900643303 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F8D2E698B1300643303 /* TransferViewController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		D0F40F8A2E698AEE00643303 /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				D0F40F8B2E698B0300643303 /* TransferProtocol.swift */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D0F40F172E6966FF00643303 /* bankaViperClean */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D0F40F2C2E69670300643303 /* Build configuration list for PBXNativeTarget "bankaViperClean" */;
+			buildPhases = (
+				D0F40F142E6966FF00643303 /* Sources */,
+				D0F40F152E6966FF00643303 /* Frameworks */,
+				D0F40F162E6966FF00643303 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = bankaViperClean;
+			packageProductDependencies = (
+				D0F40F322E69698400643303 /* FirebaseAnalytics */,
+				D0F40F342E69698400643303 /* FirebaseAnalyticsOnDeviceConversion */,
+				D0F40F362E69698400643303 /* FirebaseAnalyticsSwift */,
+				D0F40F382E69698400643303 /* FirebaseAnalyticsWithoutAdIdSupport */,
+				D0F40F3A2E69698400643303 /* FirebaseAppCheck */,
+				D0F40F3D2E6969AD00643303 /* FirebaseAuth */,
+				D0F40F402E6969CB00643303 /* Alamofire */,
+				D0F40F422E6969CB00643303 /* AlamofireDynamic */,
+				D0F40F652E696CC200643303 /* FirebaseFirestore */,
+			);
+			productName = bankaViperClean;
+			productReference = D0F40F182E6966FF00643303 /* bankaViperClean.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D0F40F102E6966FF00643303 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					D0F40F172E6966FF00643303 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+				};
+			};
+			buildConfigurationList = D0F40F132E6966FF00643303 /* Build configuration list for PBXProject "bankaViperClean" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D0F40F0F2E6966FF00643303;
+			packageReferences = (
+				D0F40F312E69698400643303 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				D0F40F3F2E6969CB00643303 /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
+			productRefGroup = D0F40F192E6966FF00643303 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D0F40F172E6966FF00643303 /* bankaViperClean */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D0F40F162E6966FF00643303 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D0F40F282E69670300643303 /* LaunchScreen.storyboard in Resources */,
+				D0F40F252E69670300643303 /* Assets.xcassets in Resources */,
+				D0F40F302E69690400643303 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D0F40F142E6966FF00643303 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D0D93BB72E6AD72800E6AFEC /* BillPayViewController.swift in Sources */,
+				D0F40F702E696D4B00643303 /* LoginViewController.swift in Sources */,
+				D09B78032E71AACB001C4B98 /* ProfileProtocol.swift in Sources */,
+				D0F40F642E696C1C00643303 /* FirestoreService.swift in Sources */,
+				D0F40F902E698B2100643303 /* TransferPresenter.swift in Sources */,
+				D0D93B9F2E6AC55600E6AFEC /* BillPayProtocol.swift in Sources */,
+				D0D93BB52E6AD6F500E6AFEC /* AddBillViewController..swift in Sources */,
+				D0D93BB12E6AD66600E6AFEC /* BillPayRouter.swift in Sources */,
+				D0F40F682E696D1D00643303 /* LoginProtocol.swift in Sources */,
+				D0F40F802E696DBC00643303 /* HomeInteractor.swift in Sources */,
+				D09B77F52E71664B001C4B98 /* DepositMoneyRouter.swift in Sources */,
+				D09B78012E71AABA001C4B98 /* ProfileViewController.swift in Sources */,
+				D0F40F202E6966FF00643303 /* ViewController.swift in Sources */,
+				D0F40F6A2E696D2A00643303 /* LoginPresenter.swift in Sources */,
+				D0F40F782E696D8000643303 /* RegisterRouter.swift in Sources */,
+				D0F40F842E696DD200643303 /* HomeViewController.swift in Sources */,
+				D0D93B852E6AAC1100E6AFEC /* BillEntity.swift in Sources */,
+				D0D93BA72E6ACE0600E6AFEC /* BillListPresenter.swift in Sources */,
+				D0D93BA12E6ACA9500E6AFEC /* BillListInteractor.swift in Sources */,
+				D0F40F5E2E696B4C00643303 /* AppContainer.swift in Sources */,
+				D0D93BAF2E6AD61200E6AFEC /* AddBillRouter.swift in Sources */,
+				D0D93BA32E6ACBDC00E6AFEC /* AddBillInteractor.swift in Sources */,
+				D0D93BAD2E6AD54700E6AFEC /* BilllistRouter.swift in Sources */,
+				D09597E92E6EB3B900960902 /* IbanGenerator.swift in Sources */,
+				D0D93BAB2E6AD37800E6AFEC /* BillPayPresenter.swift in Sources */,
+				D09B77F32E716637001C4B98 /* DepositMoneyInteractor.swift in Sources */,
+				D0F40F762E696D7400643303 /* RegisterInteractor.swift in Sources */,
+				D09B77EF2E71661A001C4B98 /* DepositMoneyViewController.swift in Sources */,
+				D0F40F962E69A86900643303 /* NetworkClient.swift in Sources */,
+				D0D93BA92E6AD1E700E6AFEC /* AddBillPresenter.swift in Sources */,
+				D0F40F1C2E6966FF00643303 /* AppDelegate.swift in Sources */,
+				D0D93B9D2E6AC4BF00E6AFEC /* AddBillProtocol.swift in Sources */,
+				D09B78072E71AAF1001C4B98 /* ProfileInteractor.swift in Sources */,
+				D0D93BA52E6ACCCC00E6AFEC /* BillPayInteractor.swift in Sources */,
+				D0F40F722E696D5D00643303 /* RegisterProtocol.swift in Sources */,
+				D0F40F7C2E696DA100643303 /* HomeProtocol.swift in Sources */,
+				D0F40F622E696BF200643303 /* AuthService.swift in Sources */,
+				D0F40F742E696D6900643303 /* RegisterPresenter.swift in Sources */,
+				D0F40F1E2E6966FF00643303 /* SceneDelegate.swift in Sources */,
+				D0F40F942E698B3B00643303 /* TransferRouter.swift in Sources */,
+				D0F40F922E698B2E00643303 /* TransferInteractor.swift in Sources */,
+				D0F40F7E2E696DB000643303 /* HomePresenter.swift in Sources */,
+				D0E6826A2E72E7A4006866D7 /* TableViewCell.swift in Sources */,
+				D09B77F12E71662A001C4B98 /* DepositMoneyPresenter.swift in Sources */,
+				D0F40F822E696DC500643303 /* HomeRouter.swift in Sources */,
+				D0F40F7A2E696D8F00643303 /* RegisterViewController.swift in Sources */,
+				D0F40F8E2E698B1300643303 /* TransferViewController.swift in Sources */,
+				D09B77F72E716658001C4B98 /* DepositMoneyProtocol.swift in Sources */,
+				D0F40F982E69AAC700643303 /* RatesService.swift in Sources */,
+				D09B78092E71AAFC001C4B98 /* ProfileRouter.swift in Sources */,
+				D0F40F6E2E696D3E00643303 /* LoginRouter.swift in Sources */,
+				D0F40F8C2E698B0300643303 /* TransferProtocol.swift in Sources */,
+				D0F40F6C2E696D3500643303 /* LoginInteractor.swift in Sources */,
+				D09B78052E71AADD001C4B98 /* ProfilePresenter.swift in Sources */,
+				D0D93BB32E6AD6C800E6AFEC /* BillsListViewController.swift in Sources */,
+				D0F40F602E696B9B00643303 /* ApiClient.swift in Sources */,
+				D0D93B9A2E6AC24C00E6AFEC /* BillListProtocol.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		D0F40F262E69670300643303 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D0F40F272E69670300643303 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		D0F40F2A2E69670300643303 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D0F40F2B2E69670300643303 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D0F40F2D2E69670300643303 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = bankaViperClean/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.info.bankaViperClean;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D0F40F2E2E69670300643303 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = bankaViperClean/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.info.bankaViperClean;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D0F40F132E6966FF00643303 /* Build configuration list for PBXProject "bankaViperClean" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D0F40F2A2E69670300643303 /* Debug */,
+				D0F40F2B2E69670300643303 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D0F40F2C2E69670300643303 /* Build configuration list for PBXNativeTarget "bankaViperClean" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D0F40F2D2E69670300643303 /* Debug */,
+				D0F40F2E2E69670300643303 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D0F40F312E69698400643303 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.24.0;
+			};
+		};
+		D0F40F3F2E6969CB00643303 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.10.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D0F40F322E69698400643303 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D0F40F312E69698400643303 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		D0F40F342E69698400643303 /* FirebaseAnalyticsOnDeviceConversion */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D0F40F312E69698400643303 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsOnDeviceConversion;
+		};
+		D0F40F362E69698400643303 /* FirebaseAnalyticsSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D0F40F312E69698400643303 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsSwift;
+		};
+		D0F40F382E69698400643303 /* FirebaseAnalyticsWithoutAdIdSupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D0F40F312E69698400643303 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsWithoutAdIdSupport;
+		};
+		D0F40F3A2E69698400643303 /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D0F40F312E69698400643303 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+		D0F40F3D2E6969AD00643303 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D0F40F312E69698400643303 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		D0F40F402E6969CB00643303 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D0F40F3F2E6969CB00643303 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+		D0F40F422E6969CB00643303 /* AlamofireDynamic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D0F40F3F2E6969CB00643303 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = AlamofireDynamic;
+		};
+		D0F40F652E696CC200643303 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D0F40F312E69698400643303 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D0F40F102E6966FF00643303 /* Project object */;
+}
